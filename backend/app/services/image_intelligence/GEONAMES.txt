@@ -1,0 +1,7 @@
+Place data from GeoNames, https://www.geonames.org/ (16 December 2026).
+Used under Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+Data source https://download.geonames.org/export/dump/
+The compressed index adapts cities1000.txt, admin1CodesASCII.txt and countryInfo.txt.
+Populated places were filtered to exclude historical, abandoned, submerged and subdivision
+records, joined with region and country labels, sorted by latitude, reduced to five
+columns and compressed. This work is independent of GeoNames. Coverage is incomplete.

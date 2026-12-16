@@ -1,0 +1,8 @@
+.cr-grid {
+  background-color: var(--color-panel);
+  background-image: radial-gradient(ellipse at center,#141c19 18%,transparent 78%),radial-gradient(#324139 1px,transparent 1px);
+  background-size: auto, 17px 17px;
+}
+.cr-scanline {animation: cr-sweep 1.65s ease-in-out infinite alternate; box-shadow:0 0 14px 4px #2fbf8f72}
+@keyframes cr-sweep {from{top:0}to{top:99%}}
+@media(prefers-reduced-motion:reduce){.cr-scanline{animation:none;display:none}}
